@@ -24,6 +24,20 @@ When updating the files you should follow this exact process to ensure we always
 1. Upload your files to Production
 1. Test and 🍾 
 
+## Submitting Pull Request
+
+Both development (into integration branch) and production (into the master branch) files should be their own pull requests. You should follow a general git workflow for feature branching in order to update either branch or if you have limited changes, you can directly [edit the files](https://github.com/baltimorecounty/BaltCoGo/wiki/Maintaining-the-Data-Files/_edit#submitting-pull-request) through github.
+
+### Making changes through github
+
+1. Edit file directly on github
+1. Before committing the change, copy your file contents to validate and format your json through [JSONLint](https://jsonlint.com/)
+1. Take the resulting changes from JSONLint and paste them back into github
+1. Commit your changes to a feature branch with meaningful comments
+1. Sumbit a pull request pointing to the proper environment (if you edit development files, merge into the integration branch, if you edit productions files merge into the master branch)
+1. Your code will be reviewed by a developer, and eventually approved
+1. Merge your code, you are ready to publish your changes
+
 ## Data File
 
 The data file is a JSON file. The file contains an array of Request Categories.
