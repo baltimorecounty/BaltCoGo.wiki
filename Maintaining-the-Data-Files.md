@@ -1,4 +1,4 @@
-The heart of the BaltCoGo application runs of a `.json` data file. The following guide covers how to maintain this file.
+The heart of the BaltCoGo application runs off of a `.json` data file. The following guide covers how to maintain this file.
 
 ## Environment
 
