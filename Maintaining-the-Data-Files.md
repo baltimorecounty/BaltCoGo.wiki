@@ -77,7 +77,8 @@ The data file is a JSON file. The file contains an array of Request Categories.
     "id": 1023380,
     "types": [{
             "name": "Bids, disbursements and vendors",
-            "id": 1024925
+            "id": 1024925,
+            "shouldDisableForm" : true
         },
         {
             "name": "Parking, red light and speed camera violations",
