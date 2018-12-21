@@ -1,4 +1,4 @@
-The heart of the BaltCoGo application runs off of a `.json` data file. The following guide covers how to maintain this file.
+The heart of the BaltCoGo application runs of a `.json` data file. The following guide covers how to maintain this file.
 
 ## Environment
 
@@ -67,6 +67,7 @@ The data file is a JSON file. The file contains an array of Request Categories.
 - `city` - this must be included with `parentId` and will be provided with the parent information (number)
 - `zipCode` - this must be included with `parentId` and will be provided with the parent information (number)
 - `description` - this must be included with `parentId` and will be provided with the parent information (number) 
+- `shouldDisableForm` - this flag will prevent the form from moving forward in the work flow (boolean)
 
 ### Example
 
