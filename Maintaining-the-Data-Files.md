@@ -16,7 +16,7 @@ When updating the files you should follow this exact process to ensure we always
 1. Grab a copy of the `dev` file
 1. Change the file to match your needs with **DEV** ids
 1. Upload the file to dev and test
-1. Once you are happy, submit a pull request through github to save your changes
+1. Once you are happy, [submit a pull request](#submitting-pull-request) through github to save your changes
 1. Grab a copy of the `prod` file
 1. Change the file to match your needs with **PROD** ids
 1. Once you are happy, submit a pull request through github to save your changes
